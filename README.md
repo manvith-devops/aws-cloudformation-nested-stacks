@@ -73,4 +73,4 @@ For detailed verification steps and expected results, refer to **docs/testing-gu
 - [x] Successful sharing of outputs between nested stacks
 - [x] Incremental stack updates without recreating networking resources
 - [x] Automatic rollback after an intentionally failed deployment
-````
+
