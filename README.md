@@ -1,4 +1,4 @@
-````md
+
 # AWS CloudFormation Nested Stack Deployment
 
 This project demonstrates a **modular CloudFormation architecture** using nested stacks. A single parent template coordinates three child templates responsible for networking, security, and compute resources. The deployment supports multiple environments through parameters and conditions while also demonstrating stack update and rollback capabilities.
